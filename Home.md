@@ -1,1 +1,1 @@
-Welcome to the minkindr wiki!
+**[Common frame conventions](https://github.com/ethz-asl/minkindr/wiki/Common-Transformation-Conventions)**
