@@ -28,3 +28,5 @@ void frameTransformationExample(const Transformation& T_W_Bk,
 ```
 
 Because we are using capital letters for the frame tags, we will reserve `R` and `T` as special values that *should not* be used as frame tags. `R` will represent rotation matrices (`R_A_B`) and T will represent transformation matrices (`T_A_B`).
+
+Link to Paul Furgale's workshop at ICRA14 including great & funny presentation: [Here](http://paulfurgale.info/news/2014/6/9/representing-robot-pose-the-good-the-bad-and-the-ugly)
